@@ -24,7 +24,7 @@ pip install python-arango
 
 ## الكلمات اللي بتضيفها
 
-**1045 عنصراً عربياً** (الدوال: 692، الثوابت: 353).
+**1041 عنصراً عربياً** (الدوال: 688، الثوابت: 353).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -229,7 +229,6 @@ pip install python-arango
 | `أرانجو_ريبليكاتيون_ريبليكاتيون_كلوستير_ينفينتوري` | `arango.replication.Replication.cluster_inventory` | دالة |
 | `أرانجو_ريبليكاتيون_ريبليكاتيون_لوجير_أول_تيك` | `arango.replication.Replication.logger_first_tick` | دالة |
 | `أرانجو_ريبليكاتيون_ريبليكاتيون_لوجير_حالة` | `arango.replication.Replication.logger_state` | دالة |
-| `أرانجو_ريبليكاتيون_ريبليكاتيون_ماك_سلاف` | `arango.replication.Replication.make_slave` | دالة |
 | `أرانجو_ريبليكاتيون_ريبليكاتيون_مدّد_فرّغ_باتش` | `arango.replication.Replication.extend_dump_batch` | دالة |
 | `أرانجو_ريبليكاتيون_ريبليكاتيون_ينفينتوري` | `arango.replication.Replication.inventory` | دالة |
 | `أرانجو_ريسبونس_ريسبونس` | `arango.response.Response` | دالة |
@@ -373,11 +372,8 @@ pip install python-arango
 | `أرانجو_كوليكتيون_كوليكتيون_أدرج_كثير` | `arango.collection.Collection.insert_many` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_أضف_بيرسيستينت_فهرس` | `arango.collection.Collection.add_persistent_index` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_أضف_جيو_فهرس` | `arango.collection.Collection.add_geo_index` | دالة |
-| `أرانجو_كوليكتيون_كوليكتيون_أضف_سكيبليست_فهرس` | `arango.collection.Collection.add_skiplist_index` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_أضف_فهرس` | `arango.collection.Collection.add_index` | دالة |
-| `أرانجو_كوليكتيون_كوليكتيون_أضف_فولتيكست_فهرس` | `arango.collection.Collection.add_fulltext_index` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_أضف_مدة_حياة_فهرس` | `arango.collection.Collection.add_ttl_index` | دالة |
-| `أرانجو_كوليكتيون_كوليكتيون_أضف_هاش_فهرس` | `arango.collection.Collection.add_hash_index` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_أضف_ينفيرتيد_فهرس` | `arango.collection.Collection.add_inverted_index` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_إحصاءات` | `arango.collection.Collection.statistics` | دالة |
 | `أرانجو_كوليكتيون_كوليكتيون_احذف_طابق` | `arango.collection.Collection.delete_match` | دالة |
